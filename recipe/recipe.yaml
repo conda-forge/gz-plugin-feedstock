@@ -100,4 +100,4 @@ about:
 extra:
   feedstock-name: ${{ repo_name }}
   recipe-maintainers:
-    - traversaro
+    - conda-forge/gz-sim
